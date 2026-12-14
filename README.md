@@ -60,8 +60,8 @@ qwerty/
   cli.py                 命令行入口
 examples/sample_project/ 演示用小型项目
 examples/qwerty-report.html 演示报告
-tests/                   27 项 pytest 用例
-docs/大作业报告.md        课程论文（含分工与提交规划）
+tests/                   34 项 pytest 用例
+docs/大作业报告.md        课程论文
 ```
 
 ## 测试
@@ -69,19 +69,6 @@ docs/大作业报告.md        课程论文（含分工与提交规划）
 ```bash
 python -m pytest -q
 ```
-
-## 四人分工与提交规划
-
-评分中的平时成绩按 GitHub 提交记录计算，建议组长建仓后开四个分支，每个功能点单独提交，避免一次性大提交。
-
-| 成员 | 负责模块 | 建议提交内容 | 建议提交数 |
-| --- | --- | --- | --- |
-| 组长 A | `models.py`、`rules.py`、`analyzer.py`、`discover.py` | 数据模型、阈值规则、扫描编排、聚合统计、README | 8-10 |
-| 成员 B | `metrics/cyclomatic.py`、`metrics/lines.py` | 判定点遍历、嵌套深度、行数统计及对应单元测试 | 6-8 |
-| 成员 C | `metrics/coupling.py`、导入解析 | 类引用解析、Ce/Ca 计算、耦合用例与跨模块用例 | 6-8 |
-| 成员 D | `reporters/`、`cli.py`、`examples/` | 终端报告、JSON、HTML 可视化、CLI 参数、示例项目 | 8-10 |
-
-建议提交信息格式：`feat(metrics): 支持 match 分支复杂度统计`、`test(coupling): 补充相对导入解析用例`、`docs(report): 完成测试章节`。
 
 ## 指标口径
 
