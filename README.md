@@ -26,11 +26,11 @@ python -m pip install -e .
 ## 使用
 
 ```bash
-qwerty <路径>                      # 终端报告
-qwerty <路径> -f json              # JSON 输出到标准输出
+qwerty <路径> # 终端报告
+qwerty <路径> -f json # JSON 输出到标准输出
 qwerty <路径> -f html -o report.html
 qwerty <路径> --top 30 --exclude "tests/*"
-python -m qwerty <路径>            # 未安装时直接运行
+python -m qwerty <路径> # 未安装时直接运行
 ```
 
 常用参数：
