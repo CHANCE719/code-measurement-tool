@@ -10,4 +10,4 @@ venv/
 .ruff_cache/
 .idea/
 .vscode/
-qwerty-report.html
+/qwerty-report.html
